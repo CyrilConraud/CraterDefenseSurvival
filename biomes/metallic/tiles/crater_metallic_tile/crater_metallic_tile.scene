@@ -1,0 +1,134 @@
+entity_count "3"
+//editor "index(2)"
+EntityTemplate
+{
+	base_blueprint "buildings/defense/portal"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-2"
+					y "-0.010203481"
+					z "-2"
+				}
+
+				max
+				{
+					x "2"
+					y "1"
+					z "2"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "1"
+				z "17"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(4)"
+EntityTemplate
+{
+	base_blueprint "units/spawner/volume_regular_units_spawner"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-0.51"
+					y "-0.51"
+					z "-0.51"
+				}
+
+				max
+				{
+					x "0.51"
+					y "0.51"
+					z "0.51"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "130.0046"
+				z "48.081963"
+			}
+
+			scale
+			{
+				x "34.785194"
+				y "2"
+				z "45.64966"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(5)"
+EntityTemplate
+{
+	base_blueprint "props/crystals/metal_big_03_skin1"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-4.021482"
+					y "-0.65244293"
+					z "-4.0512104"
+				}
+
+				max
+				{
+					x "3.8157802"
+					y "12.010555"
+					z "3.794487"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "10.795761"
+				z "10.605522"
+			}
+
+		}
+
+	}
+
+}
+

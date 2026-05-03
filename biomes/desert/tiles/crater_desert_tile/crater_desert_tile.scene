@@ -1,0 +1,244 @@
+entity_count "5"
+//editor "index(3)"
+EntityTemplate
+{
+	base_blueprint "buildings/defense/portal"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-2"
+					y "-0.010203481"
+					z "-2"
+				}
+
+				max
+				{
+					x "2"
+					y "1"
+					z "2"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "11"
+				y "4.7683716e-07"
+				z "11"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(4)"
+EntityTemplate
+{
+	base_blueprint "resources/volume_random_liquids"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-0.51"
+					y "-0.51"
+					z "-0.51"
+				}
+
+				max
+				{
+					x "0.51"
+					y "0.51"
+					z "0.51"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "-17.825436"
+				y "-3"
+				z "51.73062"
+			}
+
+			scale
+			{
+				x "53.7311"
+				y "4"
+				z "59.040092"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(5)"
+EntityTemplate
+{
+	base_blueprint "resources/volume_resource_water"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-0.5"
+					y "-0.5"
+					z "-0.5"
+				}
+
+				max
+				{
+					x "0.5"
+					y "0.5"
+					z "0.5"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "56"
+				y "-3"
+				z "-26.637455"
+			}
+
+			scale
+			{
+				x "66.41621"
+				y "4"
+				z "59.040092"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(6)"
+EntityTemplate
+{
+	base_blueprint "resources/volume_resource_mud"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-0.5"
+					y "-0.5"
+					z "-0.5"
+				}
+
+				max
+				{
+					x "0.5"
+					y "0.5"
+					z "0.5"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "-13.733925"
+				y "-3"
+				z "-19.231155"
+			}
+
+			scale
+			{
+				x "66.41621"
+				y "4"
+				z "59.040092"
+			}
+
+		}
+
+	}
+
+}
+
+//editor "index(7)"
+EntityTemplate
+{
+	base_blueprint "resources/volume_resource_mud"
+	components
+	{
+		LocalAabbDesc
+		{
+			local_aabb
+			{
+				min
+				{
+					x "-0.5"
+					y "-0.5"
+					z "-0.5"
+				}
+
+				max
+				{
+					x "0.5"
+					y "0.5"
+					z "0.5"
+				}
+
+			}
+
+		}
+
+		TransformComponent
+		{
+			position
+			{
+				x "142.9723"
+				y "-3"
+				z "144.37384"
+			}
+
+			scale
+			{
+				x "66.41621"
+				y "4"
+				z "59.040092"
+			}
+
+		}
+
+	}
+
+}
+
